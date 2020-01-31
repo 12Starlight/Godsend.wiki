@@ -1,4 +1,4 @@
-> {
+`{
   entities: {
     watchlist: {
       1: {
@@ -62,4 +62,4 @@
     chirpForm: ["Post body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}
+}`
