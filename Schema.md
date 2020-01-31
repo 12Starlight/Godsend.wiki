@@ -2,7 +2,9 @@
 
 | Column name        | Data type	| Details                   |
 | ------------------ | ---------- | ------------------------- |
-| `id`	             | integer    | not null, primary key     |
+| `godsend_id`	     | integer    | not null, primary key     |
+| `first_name`	      | string     | not null, indexed         |
+| `last_name`	       | string     | not null, indexed         |
 | `username`	       | string	    | not null, indexed, unique |
 | `email`	           | string	    | not null, indexed, unique |
 | `password_digest`  | string	    | not null                  | 
@@ -10,6 +12,8 @@
 | `created_at`	     | datetime	  | not null                  |
 | `updated_at`	     | datetime	  | not null                  |
 
+>* index on first_name
+>* index on last_name
 >* index on username, unique: true
 >* index on email, unique: true
 >* index on session_token, unique: true
