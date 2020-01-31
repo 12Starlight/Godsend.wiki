@@ -60,6 +60,7 @@
 | `buy`            | boolean    | not null, indexed, unique |
 | `sell`           | boolean    | not null, indexed, unique |
 | `price`          | integer    | not null, indexed, unique |
+| `no_shares`          | integer    | not null, indexed, unique |
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
 
