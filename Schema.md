@@ -35,7 +35,7 @@
 
 &nbsp;
 
-### **securities**
+### **assets**
 
 | Column Name      | Data type	| Details                   |
 | ---------------- | ---------- | ------------------------- |
