@@ -1,1 +1,61 @@
-Coming soon
+### **users**
+
+| Column name        | Data type	| Details                   |
+| ------------------ | ---------- | ------------------------- |
+| `id`	             | integer    | not null, primary key     |
+| `username`	       | string	    | not null, indexed, unique |
+| `email`	           | string	    | not null, indexed, unique |
+| `password_digest`  | string	    | not null                  | 
+| `session_token`    | string     | not null, indexed, unique |
+| `created_at`	     | datetime	  | not null                  |
+| `updated_at`	     | datetime	  | not null                  |
+
+>* index on username, unique: true
+>* index on email, unique: true
+>* index on session_token, unique: true
+
+&nbsp;
+
+### **watchlists**
+
+| Column Name      | Data type	| Details                   |
+| ---------------- | ---------- | ------------------------- |
+| `id	`            | integer    | not null, primary key     |
+| `user_id`        | integer    | not null, indexed, unique |
+| `stock_id`       | integer	  | not null, indexed, unique |
+| `created_at`	   | datetime	  | not null                  |
+| `updated_at`	   | datetime	  | not null                  |
+
+>* user_id references users
+>* index on user_id
+
+&nbsp;
+
+### **assets**
+
+| Column Name      | Data type	| Details                   |
+| ---------------- | ---------- | ------------------------- |
+| `id	`            | integer    | not null, primary key     |
+| `title`          | string	    | not null, indexed, unique |
+| `price`          | integer	  | not null, indexed, unique |
+| `p/e`            | integer    | not null, indexed, unique |
+| `created_at`	   | datetime	  | not null                  |
+| `updated_at`	   | datetime	  | not null                  |
+
+>* index on title 
+
+### **trades**
+
+| Column Name      | Data type	| Details                   |
+| ---------------- | ---------- | ------------------------- |
+| `id	`            | integer    | not null, primary key     |
+| `stock_id`       | integer	  | not null, indexed, unique |
+| `user_id`        | integer	  | not null, indexed, unique |
+| `buy`            | boolean    | not null, indexed, unique |
+| `sell`           | boolean    | not null, indexed, unique |
+| `price`          | integer    | not null, indexed, unique |
+| `created_at`	   | datetime	  | not null                  |
+| `updated_at`	   | datetime	  | not null                  |
+
+>* index on user_id
+>* index on stock_id 
