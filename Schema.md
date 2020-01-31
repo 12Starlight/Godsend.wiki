@@ -30,8 +30,8 @@
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
 
->* user_id references users
->* index on user_id
+>* godsend_id references users
+>* index on godsend_id
 
 &nbsp;
 
@@ -63,5 +63,5 @@
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
 
->* index on user_id
+>* index on godsend_id
 >* index on stock_id 
