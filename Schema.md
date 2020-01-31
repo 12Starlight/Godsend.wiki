@@ -44,6 +44,8 @@
 
 >* index on title 
 
+&nbsp;
+
 ### **trades**
 
 | Column Name      | Data type	| Details                   |
