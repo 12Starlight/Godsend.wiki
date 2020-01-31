@@ -25,7 +25,7 @@
 | Column Name      | Data type	| Details                   |
 | ---------------- | ---------- | ------------------------- |
 | `id	`            | integer    | not null, primary key     |
-| `user_id`        | integer    | not null, indexed, unique |
+| `godsend_id`        | integer    | not null, indexed, unique |
 | `stock_id`       | integer	  | not null, indexed, unique |
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
@@ -56,7 +56,7 @@
 | ---------------- | ---------- | ------------------------- |
 | `id	`            | integer    | not null, primary key     |
 | `stock_id`       | integer	  | not null, indexed, unique |
-| `user_id`        | integer	  | not null, indexed, unique |
+| `godsend_id`        | integer	  | not null, indexed, unique |
 | `buy`            | boolean    | not null, indexed, unique |
 | `sell`           | boolean    | not null, indexed, unique |
 | `price`          | integer    | not null, indexed, unique |
