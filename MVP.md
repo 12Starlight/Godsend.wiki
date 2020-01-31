@@ -14,7 +14,7 @@
 ### **3. Asset/Stock Detail (02/10/2020)**
   * Logged in users can access information on specific stocks that they own, based on search paremeters 
   * Users can see the stocks they own
-  * Users can get bank information and profit and loss statments on each stock
+  * Users can get profit and loss statmentes on each stock
 
 &nbsp;
 
