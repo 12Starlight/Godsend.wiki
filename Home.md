@@ -1,1 +1,1 @@
-## **<kbd>Godsend</>** Design Documents 
+## <kbd>Godsend</> Design Documents 
