@@ -34,14 +34,12 @@
 
 ### **WatchList**
   * `GET /api/watchlist` ~ returns all stocks being watched
+  * `POST /api/watchlist/:id ~ adds stock to the watchlist
   * `DELETE /api/watchlist/:id` ~ removes stock from watchlist
 
 
-&nbsp;
 
-### **Asset/Stock Search**
-  * `GET /api/assets` ~ returns relevent securites (filtered by data/parmams)
-  * `POST /api/assets` ~  picks security to put in watchlist
-  * `DELETE /api/assets/:id` ~ deletes security that is in watchlist
+
+
 
 
