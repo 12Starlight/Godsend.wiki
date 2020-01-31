@@ -2,7 +2,7 @@
 
 | Column name        | Data type	| Details                   |
 | ------------------ | ---------- | ------------------------- |
-| `godsend_id`	     | integer    | not null, primary key     |
+| `id`	     | integer    | not null, primary key     |
 | `first_name`	      | string     | not null, indexed         |
 | `last_name`	       | string     | not null, indexed         |
 | `username`	       | string	    | not null, indexed, unique |
