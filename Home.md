@@ -1,4 +1,4 @@
-## **`Godsend, a securities trading app`** Design Documents 
+## **`Godsend`**, a <kbd>securities trading app</kbd> (Design Documents) 
   * [Backend Routes](./https://github.com/12Starlight/Interchange/wiki/Backend-Routes)
   * [Frontend Routes](./https://github.com/12Starlight/Interchange/wiki/Frontend-Routes)
   * [MVP](./https://github.com/12Starlight/Interchange/wiki/MVP)
