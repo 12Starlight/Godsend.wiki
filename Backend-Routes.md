@@ -3,7 +3,7 @@
 &nbsp;
 
 ### **Users**
-  * `GET /api/users` ~ returns the users information in a dashboard format with a list of stocks in a portfolio
+  * `GET /api/users/:id` ~ returns the users information in a dashboard format with a list of stocks in a portfolio
   * `POST /api/users` ~ sign up
 
 
