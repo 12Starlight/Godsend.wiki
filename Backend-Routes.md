@@ -22,7 +22,7 @@
 
 &nbsp;
 
-### **Trade**
+### **Trade/Portfolio**
   * `POST /api/trades/:buy` ~ buys security to go long in the market
   * `POST /api/trades/:sell` ~ sells security to go short in the market
   * `DELETE /api/trades/:id` ~ closes trade 
