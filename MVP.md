@@ -3,7 +3,7 @@
 ### **2. New account creation, login, and guest/demo login (02/06/2020)**
   * Users can sign up, sign in, log out (session tokens)
   * Users can use a demo account to login in order to get a feel for the site
-  * Users can not use certain features without loggin in:
+  * Users can not use certain features without logging in:
     * Getting access to dashboard + portfolio (money, traded stocks)
     * Seeing stock information for the stock looked up (detail)
     * Viewing a watchlist (index)
@@ -12,9 +12,9 @@
 &nbsp;
 
 ### **3. Asset/Stock Detail (02/10/2020)**
-  * Logged in users can access information on specific stocks that they own, based on search paremeters 
+  * Logged in users can access information on specific stocks that they own, based on search parameters 
   * Users can see the stocks they own
-  * Users can get profit and loss statmentes on each stock
+  * Users can get profit and loss statements on each stock
 
 &nbsp;
 
