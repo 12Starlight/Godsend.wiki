@@ -19,7 +19,6 @@
   * `GET /api/securities` ~ returns relevent securites (filtered by data/params)
   * `GET /api/securities/:id` ~ returns owned securities
   * `POST /api/securities` ~  picks security to put in portfolio
-  * `DELETE /api/securities/:id` ~ deletes security that is in portfolio
 
 &nbsp;
 
