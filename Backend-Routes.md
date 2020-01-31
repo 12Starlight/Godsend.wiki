@@ -34,7 +34,7 @@
 
 ### **WatchList**
   * `GET /api/watchlist` ~ returns all stocks being watched
-  * `POST /api/watchlist/:id ~ adds stock to the watchlist
+  * `POST /api/watchlist/:id` ~ adds stock to the watchlist
   * `DELETE /api/watchlist/:id` ~ removes stock from watchlist
 
 
