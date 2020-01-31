@@ -17,7 +17,7 @@
 
 ### **Asset/Stock Detail**
   * `GET /api/securities` ~ returns relevent securites (filtered by data/params)
-  * `GET /api/securities/:id` ~ returns owned securities
+  * `GET /api/securities/:id` ~ returns specific security 
   * `POST /api/securities` ~  picks security to put in portfolio
 
 &nbsp;
