@@ -1,4 +1,5 @@
-### **1. Hosting on Heroku (02/03/2020)**
+### **1. Hosting on Heroku (02/03/2020)** :+1:
+:thumbsup:
 
 ### **2. New account creation, login, and guest/demo login (02/06/2020)**
   * Users can sign up, sign in, log out (session tokens)
