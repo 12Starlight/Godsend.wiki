@@ -42,12 +42,12 @@
 | `id	`            | integer    | not null, primary key     |
 | `ticker`          | string	  | not null, indexed, unique |
 | `company`          | string	    | not null, indexed, unique |
-| `previous_close`          | integer	  | not null, indexed, unique |
-| `bid_price`          | integer	  | not null, indexed, unique |
-| `ask_price`          | integer	  | not null, indexed, unique |
-| `pe_ratio`            | integer    | not null, indexed, unique |
-| `week_52_high`          | integer	  | not null, indexed, unique |
-| `week_52_low`          | integer	  | not null, indexed, unique |
+| `previous_close`          | integer	  | not null, indexed |
+| `bid_price`          | integer	  | not null, indexed |
+| `ask_price`          | integer	  | not null, indexed |
+| `pe_ratio`            | integer    | not null, indexed |
+| `week_52_high`          | integer	  | not null, indexed |
+| `week_52_low`          | integer	  | not null, indexed |
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
 
