@@ -42,6 +42,7 @@
 | `id	`            | integer    | not null, primary key     |
 | `ticker`          | string	  | not null, indexed, unique |
 | `company`          | string	    | not null, indexed, unique |
+| `previous_close`          | integer	  | not null, indexed, unique |
 | `bid_price`          | integer	  | not null, indexed, unique |
 | `ask_price`          | integer	  | not null, indexed, unique |
 | `pe_ratio`            | integer    | not null, indexed, unique |
