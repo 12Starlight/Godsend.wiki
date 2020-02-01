@@ -5,6 +5,7 @@
 ### **Users**
   * `GET /api/users/:id` ~ returns the users information in a dashboard format with a list of stocks in a portfolio
   * `POST /api/users` ~ sign up
+  * `PATCH /api/users/:id` ~ update user information
   * `DELETE /api/users/:id` ~ delete user profile 
 
 
