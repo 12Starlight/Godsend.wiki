@@ -40,9 +40,13 @@
 | Column Name      | Data type	| Details                   |
 | ---------------- | ---------- | ------------------------- |
 | `id	`            | integer    | not null, primary key     |
+| `ticker`          | string	  | not null, indexed, unique |
 | `title`          | string	    | not null, indexed, unique |
-| `price`          | integer	  | not null, indexed, unique |
-| `p/e`            | integer    | not null, indexed, unique |
+| `bid_price`          | integer	  | not null, indexed, unique |
+| `ask_price`          | integer	  | not null, indexed, unique |
+| `pe_ratio`            | integer    | not null, indexed, unique |
+| `week_52_high`          | integer	  | not null, indexed, unique |
+| `week_52_low`          | integer	  | not null, indexed, unique |
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
 
