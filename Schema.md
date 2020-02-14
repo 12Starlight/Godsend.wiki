@@ -26,6 +26,7 @@
 | ---------------- | ---------- | ------------------------- |
 | `id	`            | integer    | not null, primary key     |
 | `godsend_id`        | integer    | not null, indexed, unique |
+| `securities_id`        | integer    | not null, indexed, unique |
 | `name`       | string	  | not null, indexed, unique |
 | `ticker`       | string	  | indexed, unique |
 | `created_at`	   | datetime	  | not null                  |
