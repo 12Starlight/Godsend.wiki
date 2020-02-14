@@ -20,7 +20,7 @@
 
 &nbsp;
 
-### **watchlists**
+### **watchlist_securities**
 
 | Column Name      | Data type	| Details                   |
 | ---------------- | ---------- | ------------------------- |
