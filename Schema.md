@@ -25,15 +25,18 @@
 | Column Name      | Data type	| Details                   |
 | ---------------- | ---------- | ------------------------- |
 | `id	`            | integer    | not null, primary key     |
-| `godsend_id`        | integer    | not null, indexed, unique |
-| `securities_id`        | integer    | not null, indexed, unique |
-| `name`       | string	  | not null, indexed, unique |
+| `godsend_id`        | integer    | not null, indexed |
+| `securities_id`        | integer    | not null, indexed |
+| `company_name`       | string	  | not null, indexed, unique |
 | `ticker`       | string	  | indexed, unique |
 | `created_at`	   | datetime	  | not null                  |
 | `updated_at`	   | datetime	  | not null                  |
 
 >* godsend_id references users
 >* index on godsend_id
+>* index on sequrities_id
+>* index on company_name
+>* index on ticker
 
 &nbsp;
 
